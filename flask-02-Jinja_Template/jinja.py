@@ -9,7 +9,7 @@ def sum():
      value1 = 50
      value2 = 120
      sum = value1 + value2
-     return render_template('body.html', value1 , value2, sum)
+     return render_template('body.html', value1 = value1 , value2 = value2, sum = sum)
 
 
 if __name__== "__main__":
